@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Trust Checklist: free kit | Akbar Ahmed Khan</title>
+<meta name="description" content="20 questions before you ship an AI feature. 20 yes/no questions, 5 points each = score out of 100. Tick the boxes and get your score.">
+<meta property="og:title" content="AI Trust Checklist: free kit">
+<meta property="og:description" content="20 questions before you ship an AI feature. 20 yes/no questions, 5 points each = score out of 100. Tick the boxes and get your score.">
+<meta property="og:image" content="https://akbar-ai-labs.github.io/assets/akbar.jpg">
+<link rel="icon" href="../../assets/akbar.jpg">
+<link rel="stylesheet" href="../../assets/site.css">
+<style>
+.layout{display:grid;grid-template-columns:1fr 270px;gap:28px;align-items:start;margin-top:28px}
+.grp h2{font-size:30px;margin:26px 0 8px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.grp h2 small{font-family:'Inter Tight',sans-serif;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.grp:first-child h2{margin-top:0}
+.q{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:2px solid var(--tx);border-radius:12px;padding:12px 14px;margin:8px 0;cursor:pointer;font-size:17px;line-height:1.45}
+.q.stop{border-color:#B3261E}
+.q input{flex:none;width:22px;height:22px;margin-top:2px;accent-color:#16130F;cursor:pointer}
+.q .n{flex:none;width:24px;font-weight:800;color:var(--acc)}
+.q .t{flex:1}
+.q .must{flex:none;font-size:12px;font-weight:800;color:#B3261E;background:#FCE4E1;border-radius:999px;padding:3px 9px;margin-top:2px;white-space:nowrap}
+.q:has(input:checked){background:#FFF6CF}
+.score{position:sticky;top:20px;background:var(--tx);color:var(--bg);border-radius:18px;padding:22px;box-shadow:6px 6px 0 var(--acc)}
+.score .k{font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--hl)}
+.score .big{font-family:'Instrument Serif',Georgia,serif;font-size:76px;line-height:1;margin:6px 0 2px}
+.score .big small{font-size:30px;color:#B8B0A2}
+.score .band{display:inline-block;font-weight:800;border-radius:999px;padding:6px 12px;margin-top:8px;background:var(--bg);color:var(--tx)}
+.score .warn{margin-top:12px;font-size:14px;line-height:1.45;color:#FFB4A8}
+.score .bands{margin-top:14px;font-size:13px;line-height:1.7;color:#CFC7B8}
+.score button{margin-top:14px;background:none;border:1.5px solid #6B6458;color:var(--bg);border-radius:999px;padding:7px 14px;font:600 13px 'Inter Tight',sans-serif;cursor:pointer}
+.rule{margin-top:26px;background:#FCE4E1;border:2px solid #B3261E;border-radius:12px;padding:12px 16px;font-weight:600;color:#7A1A14}
+.dev{margin-top:30px;background:var(--hl);border-radius:8px;padding:18px 20px;font-size:17px;transform:rotate(-.5deg);box-shadow:0 8px 18px rgba(22,19,15,.14)}
+.dev a{color:var(--tx);font-weight:800}
+@media (max-width:760px){.layout{grid-template-columns:1fr}.score{position:sticky;bottom:10px;top:auto;padding:12px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px}.score .k,.score .bands,.score button{display:none}.score .big{font-size:40px;margin:0}.score .big small{font-size:18px}.score .band{margin-top:0}.score .warn{flex-basis:100%;margin-top:2px;font-size:13px}.q{flex-wrap:wrap}.q .t{flex:1 1 calc(100% - 72px)}.q .must{order:5;margin-left:72px}}
+@media print{header,footer,.btn,.score button{display:none}.layout{grid-template-columns:1fr 220px}}
+</style>
+<script data-goatcounter="https://akbar-ai-labs.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="/assets/track.js" defer></script>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="sig" href="https://www.linkedin.com/in/akbar-ahmed-khan/"><img src="../../assets/akbar.jpg" alt="Akbar Ahmed Khan"><span><b>Akbar Ahmed Khan</b><small>Engineer · AI Product Builder</small></span></a>
+  <nav><a href="https://www.linkedin.com/in/akbar-ahmed-khan/">Follow on LinkedIn</a></nav>
+</div></header>
+<main><div class="wrap">
+  <span class="lbl">free kit · Checklist · PDF</span>
+  <h1>AI Trust <span class="hl"><i>Checklist</i></span></h1>
+  <p class="lead">20 questions before you ship an AI feature. For product managers, designers, engineers and founders. No install.</p>
+  <p style="margin-top:10px;color:var(--mu);max-width:640px">20 yes/no questions, 5 points each = score out of 100. Pick one AI feature and tick every question you can answer “yes”. Nothing you tick leaves this page.</p>
+  <a class="btn" href="ai-trust-checklist.pdf" download>Download printable PDF</a>
+  <div class="layout">
+    <div id="list"><div class="grp"><h2>Show the source <small>Source</small></h2><label class="q"><input type="checkbox" data-stop="0"><span class="n">1</span><span class="t">Does every answer show what it’s based on?</span></label><label class="q"><input type="checkbox" data-stop="0"><span class="n">2</span><span class="t">Does a source open at the exact place (page, row, clause)?</span></label><label class="q"><input type="checkbox" data-stop="0"><span class="n">3</span><span class="t">When nothing is found, does it say so instead of guessing?</span></label></div><div class="grp"><h2>Say when it’s unsure <small>Unsure</small></h2><label class="q stop"><input type="checkbox" data-stop="1"><span class="n">4</span><span class="t">Do amounts, names, dates and IDs that reach a customer or a tool come from records, never from the AI’s guess?</span><span class="must">⛔ must be yes</span></label><label class="q"><input type="checkbox" data-stop="0"><span class="n">5</span><span class="t">Does it say “not sure” in words when it isn’t?</span></label><label class="q"><input type="checkbox" data-stop="0"><span class="n">6</span><span class="t">When sources disagree, does it show both and ask?</span></label></div><div class="grp"><h2>Show the steps <small>Steps</small></h2><label class="q"><input type="checkbox" data-stop="0"><span class="n">7</span><span class="t">During a wait, does it show named steps, not a spinner?</span></label><label class="q"><input type="checkbox" data-stop="0"><span class="n">8</span><span class="t">Does Stop really stop the work?</span></label></div><div class="grp"><h2>Ask before acting <small>Ask</small></h2><label class="q stop"><input type="checkbox" data-stop="1"><span class="n">9</span><span class="t">Do risky actions (money, sending, deleting) need a person’s approval?</span><span class="must">⛔ must be yes</span></label><label class="q stop"><input type="checkbox" data-stop="1"><span class="n">10</span><span class="t">Is that approval enforced on the server, not just hidden in the UI?</span><span class="must">⛔ must be yes</span></label><label class="q"><input type="checkbox" data-stop="0"><span class="n">11</span><span class="t">For bulk actions, can people see and untick each item?</span></label></div><div class="grp"><h2>Make it undoable <small>Undo</small></h2><label class="q"><input type="checkbox" data-stop="0"><span class="n">12</span><span class="t">Can people undo, or is there a delay before sending?</span></label><label class="q"><input type="checkbox" data-stop="0"><span class="n">13</span><span class="t">Is there a history of what the AI did and who approved it?</span></label><label class="q"><input type="checkbox" data-stop="0"><span class="n">14</span><span class="t">Does it say plainly when something can’t be undone?</span></label></div><div class="grp"><h2>Fail helpfully <small>Fail well</small></h2><label class="q"><input type="checkbox" data-stop="0"><span class="n">15</span><span class="t">Does each failure have its own message and a next step?</span></label><label class="q"><input type="checkbox" data-stop="0"><span class="n">16</span><span class="t">Are raw error messages hidden from users?</span></label></div><div class="grp"><h2>Let people correct it <small>Correct</small></h2><label class="q"><input type="checkbox" data-stop="0"><span class="n">17</span><span class="t">Can people edit the AI’s output before it’s used?</span></label><label class="q"><input type="checkbox" data-stop="0"><span class="n">18</span><span class="t">Do corrections stick for next time?</span></label></div><div class="grp"><h2>Be clear it’s AI <small>Be clear</small></h2><label class="q"><input type="checkbox" data-stop="0"><span class="n">19</span><span class="t">Is AI content labelled as AI?</span></label><label class="q"><input type="checkbox" data-stop="0"><span class="n">20</span><span class="t">Does it say what it can’t do, and what happens to people’s data?</span></label></div>
+      <div class="rule">Any “no” on the 3 questions marked ⛔ means “not ready”, whatever the score.</div>
+    </div>
+    <aside class="score" aria-live="polite">
+      <div class="k">Your score</div>
+      <div class="big"><span id="pts">0</span><small> / 100</small></div>
+      <div><span id="yes">0</span> of 20 “yes”</div>
+      <div class="band" id="band">not ready</div>
+      <div class="warn" id="warn" hidden></div>
+      <div class="bands">90+ · ready<br>70–89 · ship with fixes<br>40–69 · risky<br>under 40 · not ready</div>
+      <button type="button" id="reset">Clear all ticks</button>
+    </aside>
+  </div>
+  <div class="dev">Want your coding tool to build all of this automatically? Handrail, a free and open-source tool for that, launches on Thursday 3 December. <a href="https://www.linkedin.com/in/akbar-ahmed-khan/">Follow me on LinkedIn</a> to get it on launch day.</div>
+</div></main>
+<footer><div class="wrap">Made by <a href="https://www.linkedin.com/in/akbar-ahmed-khan/">Akbar Ahmed Khan</a>. Free to use, change and share. Every post I share on LinkedIn comes with its own free resource like this one.</div></footer>
+<script>
+(function () {
+  var boxes = Array.prototype.slice.call(document.querySelectorAll('#list input[type=checkbox]'));
+  var pts = document.getElementById('pts'), yes = document.getElementById('yes'), band = document.getElementById('band'), warn = document.getElementById('warn');
+  function bandFor(s) { return s >= 90 ? 'ready' : s >= 70 ? 'ship with fixes' : s >= 40 ? 'risky' : 'not ready'; }
+  function update() {
+    var n = boxes.filter(function (b) { return b.checked; }).length, s = n * 5;
+    var missing = boxes.filter(function (b) { return b.dataset.stop === '1' && !b.checked; }).map(function (b) { return b.parentNode.querySelector('.n').textContent; });
+    pts.textContent = s; yes.textContent = n;
+    band.textContent = missing.length ? 'not ready' : bandFor(s);
+    warn.hidden = !missing.length;
+    warn.textContent = missing.length ? '⛔ Not ready until question' + (missing.length > 1 ? 's ' : ' ') + missing.join(', ') + (missing.length > 1 ? ' are' : ' is') + ' a “yes”, whatever the score.' : '';
+  }
+  boxes.forEach(function (b) { b.addEventListener('change', update); });
+  document.getElementById('reset').addEventListener('click', function () { boxes.forEach(function (b) { b.checked = false; }); update(); });
+  update();
+})();
+</script>
+</body>
+</html>
